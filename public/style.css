@@ -1,8 +1,62 @@
 body {
+  margin: 0;
   font-family: Arial;
-  max-width: 600px;
+  background: #121212;
+  color: white;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #1e1e1e;
+  position: fixed;
+  width: 100%;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Sections */
+section {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+#home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#home h1 {
+  font-size: 40px;
+  color: #00bfff;
+}
+
+/* Skills */
+.skills span {
+  background: #1e1e1e;
+  padding: 10px;
+  margin: 5px;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+/* Form */
+form {
+  max-width: 400px;
   margin: auto;
-  padding: 20px;
 }
 
 input, textarea {
@@ -13,5 +67,7 @@ input, textarea {
 
 button {
   padding: 10px;
+  background: #00bfff;
+  border: none;
   cursor: pointer;
 }

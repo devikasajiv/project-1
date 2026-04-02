@@ -1,21 +1,67 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Devika Portfolio</title>
+  <meta charset="UTF-8">
+  <title>Devika Sajeev Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Devika Portfolio</h1>
+<!-- Navbar -->
+<nav>
+  <h2>Devika Sajeev</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
 
-<form id="contactForm">
-  <input type="text" name="name" placeholder="Your Name" required>
-  <input type="email" name="email" placeholder="Your Email" required>
-  <textarea name="message" placeholder="Your Message" required></textarea>
-  <button type="submit">Send</button>
-</form>
+<!-- Home -->
+<section id="home">
+  <h1>Hello, I'm Devika</h1>
+  <p>Aspiring Full Stack Developer</p>
+</section>
 
-<p id="response"></p>
+<!-- About -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am Devika Sajeev, a BCA student passionate about web development.
+    I love creating modern websites and learning new technologies.
+  </p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Node.js</span>
+    <span>MySQL</span>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p id="response"></p>
+</section>
+
+<footer>
+  <p>© 2026 Devika Sajeev</p>
+</footer>
 
 <script src="script.js"></script>
 </body>
